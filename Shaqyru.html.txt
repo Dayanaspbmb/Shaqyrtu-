@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Салыбектің 50 жас мерейтойы & Әлiби 1 жас — Шақыру</title>
+  <style>
+    :root{
+      --bg: #fffaf6;
+      --card:#ffffff;
+      --accent:#8b5cf6;
+      --muted:#6b7280;
+      --shadow: 0 6px 20px rgba(15,23,42,0.08);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, #f8fafc 0%, var(--bg) 100%);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:24px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+    .container{
+      width:100%;
+      max-width:920px;
+      background:var(--card);
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:0;
+    }
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr; margin:12px; border-radius:12px}
+    }
+
+    .left{
+      padding:40px;
+      background:
+        linear-gradient(180deg, rgba(139,92,246,0.06), rgba(139,92,246,0.02));
+    }
+    .title{
+      font-size:28px;
+      font-weight:700;
+      margin:0 0 6px 0;
+      color: #0f172a;
+    }
+    .subtitle{
+      margin:0 0 18px 0;
+      color:var(--muted);
+    }
+    .hero{
+      margin:18px 0 26px 0;
+      padding:18px;
+      border-radius:12px;
+      background: linear-gradient(90deg, rgba(139,92,246,0.06), rgba(255,255,255,0.02));
+      border:1px dashed rgba(139,92,246,0.12);
+    }
+    .hero p{margin:0;color:#111827}
+
+    .details{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+      margin-top:18px;
+    }
+    .detail{
+      background:#fff;
+      border-radius:10px;
+      padding:12px;
+      box-shadow: 0 2px 8px rgba(15,23,42,0.04);
+      border:1px solid rgba(15,23,42,0.03);
+    }
+    .detail h4{margin:0 0 6px 0;font-size:13px;color:var(--muted)}
+    .detail p{margin:0;font-weight:600}
+
+    .hosts{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .actions{
+      margin-top:24px;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:10px;
+      border: none;
+      cursor:pointer;
+      font-weight:600;
+      text-decoration:none;
+      color:white;
+      background:var(--accent);
+      box-shadow: 0 6px 20px rgba(139,92,246,0.18);
+    }
+    .btn.ghost{
+      background:transparent;
+      color:var(--accent);
+      border:1px solid rgba(139,92,246,0.12);
+      box-shadow:none;
+    }
+
+    /* right column */
+    .right{
+      padding:28px;
+      background: linear-gradient(180deg, rgba(247,250,252,0.6), #ffffff);
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      align-items:stretch;
+    }
+    .map{
+      border-radius:10px;
+      background: linear-gradient(180deg,#f8fafc,#ffffff);
+      padding:14px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.04);
+      text-align:center;
+      border:1px dashed rgba(15,23,42,0.03);
+    }
+    .map small{display:block;color:var(--muted);margin-bottom:8px}
+    .address{font-weight:700}
+
+    .rsvp-card{
+      margin-top:auto;
+      padding:12px;
+      border-radius:10px;
+      border:1px solid rgba(15,23,42,0.03);
+      background:#fff;
+    }
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type="text"], input[type="email"], select, textarea{
+      width:100%;
+      padding:8px 10px;
+      border-radius:8px;
+      border:1px solid #e6e9ef;
+      margin-bottom:10px;
+      font-size:14px;
+    }
+    textarea{min-height:80px;resize:vertical}
+    .small{font-size:12px;color:var(--muted)}
+
+    footer{
+      text-align:center;
+      padding:12px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* print */
+    @media print{
+      body{background:white;padding:0}
+      .container{box-shadow:none;border-radius:0}
+      .right{display:none}
+      .btn{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main" aria-labelledby="inv-title">
+    <div class="left">
+      <h1 id="inv-title" class="title">Сіздің қадірлі қонағымыз болуға шақырамыз!</h1>
+      <p class="subtitle">Салыбектің 50 жас мерейтойы және немереміз Әлiбидің 1 жас тұсаукесеріне арналған ақ дастарқан</p>
+
+      <div class="hero">
+        <p>Құрметті қонақ, сізді осы маңызды қуанышты күндерге шақырамыз. Келіп қатысуыңызды асыға күтеміз!</p>
+      </div>
+
+      <div class="details" aria-label="Іс-шара мәліметтері">
+        <div class="detail">
+          <h4>Күні</h4>
+          <p>22 қазан 2025 жыл</p>
+        </div>
+        <div class="detail">
+          <h4>Уақыты</h4>
+          <p>17:30</p>
+        </div>
+
+        <div class="detail">
+          <h4>Мекен-жайы</h4>
+          <p>Астана қаласы, Айнакөл 59 — “Шаңырақ” мейрамханасы</p>
+        </div>
+        <div class="detail">
+          <h4>Той иелері</h4>
+          <p>Салыбек, Гүлдана</p>
+        </div>
+      </div>
+
+      <p class="hosts">Біз сіздің келуіңізді және бірге қуануымызды қалаймыз. Қосымша сұрақтар болса, төмендегі RSVP арқылы хабарласыңыз.</p>
+
+      <div class="actions" role="group" aria-label="Әрекеттер">
+        <a class="btn" href="#" id="rsvpOpen">RSVP жасау</a>
+        <a class="btn ghost" href="#" id="printBtn">Шақыртуды басып шығару</a>
+      </div>
+
+      <footer class="small">Киім коды — ресми-кеңес стилі. Балаларға арналған орын бар.</footer>
+    </div>
+
+    <aside class="right" aria-label="Қосымша ақпарат">
+      <div class="map" aria-hidden="false">
+        <small>Мекен-жай</small>
+        <div class="address">Астана, Айнакөл 59</div>
+        <div class="small" style="margin-top:8px">“Шаңырақ” мейрамханасы</div>
+        <div style="margin-top:12px">
+          <!-- Қолданушы өзіне ыңғайлы гео-сілтемені осында қоса алады -->
+          <a href="https://maps.google.com?q=Астана+Айнакөл+59" target="_blank" rel="noopener" class="small">Google Maps-та ашу</a>
+        </div>
+      </div>
+
+      <div class="rsvp-card" id="rsvpCard">
+        <h3 style="margin:0 0 10px 0">RSVP — келесіз бе?</h3>
+        <form id="rsvpForm">
+          <label for="guestName">Аты-жөні</label>
+          <input id="guestName" type="text" placeholder="Сіздің аты-жөніңіз" required>
+
+          <label for="guestEmail">Email (немесе телефон)</label>
+          <input id="guestEmail" type="text" placeholder="you@mail.com немесе +7 7xx xxx xxxx" required>
+
+          <label for="attend">Қатысуыңыз</label>
+          <select id="attend" required>
+            <option value="Иә">Иә — қатысамын</option>
+            <option value="Жоқ">Жоқ — қатыса алмаймын</option>
+            <option value="Белгісіз">Белгісіз — кейін хабарласамын</option>
+          </select>
+
+          <label for="note">Ескертпе (мысалы, диета, арнайы орын)</label>
+          <textarea id="note" placeholder="Егер бар болса, жазыңыз"></textarea>
+
+          <div style="display:flex;gap:8px">
+            <button type="button" class="btn" id="sendMail">Жіберу (Email)</button>
+            <button type="button" class="btn ghost" id="copyText">Мәтінді көшіру</button>
+          </div>
+
+          <p class="small" style="margin-top:8px">Ескерту: бұл жерде сервер жоқ — «Жіберу» басқанда сіздің пошта клиентіңіз ашылып, алдын ала толтырылған хат дайындады.</p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // Элеметтер
+    const rsvpOpen = document.getElementById('rsvpOpen');
+    const rsvpCard = document.getElementById('rsvpCard');
+    const printBtn = document.getElementById('printBtn');
+    const sendMail = document.getElementById('sendMail');
+    const copyText = document.getElementById('copyText');
+    const form = document.getElementById('rsvpForm');
+
+    // Жай операциялар
+    rsvpOpen.addEventListener('click', (e)=>{
+      e.preventDefault();
+      // жылжыту арқылы RSVP формасына апару
+      rsvpCard.scrollIntoView({behavior:'smooth', block:'center'});
+      // жағына көзге түсіру
+      rsvpCard.style.boxShadow = "0 12px 30px rgba(139,92,246,0.12)";
+      setTimeout(()=> rsvpCard.style.boxShadow = "", 1800);
+    });
+
+    printBtn.addEventListener('click', (e)=>{
+      e.preventDefault();
+      window.print();
+    });
+
+    // Mailto-парақша арқылы жіберу (клиенттік)
+    sendMail.addEventListener('click', ()=>{
+      const name = document.getElementById('guestName').value.trim();
+      const contact = document.getElementById('guestEmail').value.trim();
+      const attend = document.getElementById('attend').value;
+      const note = document.getElementById('note').value.trim();
+
+      if(!name || !contact){ alert('Аты-жөніңіз бен байланыс дерегіңізді енгізіңіз.'); return; }
+
+      const subject = encodeURIComponent('RSVP: Салыбек 50 және Әлiби 1 жас — ' + name);
+      const bodyLines = [
+        `Аты-жөні: ${name}`,
+        `Байланыс: ${contact}`,
+        `Қатысуы: ${attend}`,
+        `Ескертпе: ${note}`,
+        '',
+        'Іс-шара мәліметтері:',
+        'Күні: 22 қазан 2025 жыл',
+        'Уақыты: 17:30',
+        'Мекен-жай: Астана, Айнакөл 59 — "Шаңырақ" мейрамханасы',
+        '',
+        'Той иелері: Салыбек, Гүлдана'
+      ];
+      const body = encodeURIComponent(bodyLines.join('\n'));
+
+      // өзгертіңіз: осы жерге ұйымдастырушылардың email-ін қойсаңыз болады
+      const organizersEmail = ''; // мысалы: 'example@mail.com'
+      if(organizersEmail){
+        location.href = `mailto:${organizersEmail}?subject=${subject}&body=${body}`;
+      } else {
+        // егер email көрсетілмесе, пошта клиенті ашылып, мәтін қойылады (mailto: тек body-ды толтыра алады)
+        location.href = `mailto:?subject=${subject}&body=${body}`;
+      }
+    });
+
+    // Көшіріп алу: шақырту мәтінін клипбордқа жіберу
+    copyText.addEventListener('click', ()=>{
+      const name = document.getElementById('guestName').value.trim() || '[Аты-жөніңіз]';
+      const contact = document.getElementById('guestEmail').value.trim() || '[Email/Телефон]';
+      const attend = document.getElementById('attend').value;
+      const note = document.getElementById('note').value.trim() || '-';
+
+      const text = [
+        'Шақырту: Салыбектің 50 жас мерейтойы және Әлiби 1 жас тұсаукесер',
+        '',
+        `Аты-жөні: ${name}`,
+        `Байланыс: ${contact}`,
+        `Қатысуы: ${attend}`,
+        `Ескертпе: ${note}`,
+        '',
+        'Күні: 22 қазан 2025 жыл',
+        'Уақыты: 17:30',
+        'Мекен-жай: Астана, Айнакөл 59 — "Шаңырақ" мейрамханасы',
+        'Той иелері: Салыбек, Гүлдана'
+      ].join('\\n');
+
+      navigator.clipboard?.writeText(text).then(()=>{
+        alert('Шақырту мәтіні буферге көшірілді — сіз оны поштаға немесе мессенджерге қойып жібере аласыз.');
+      }).catch(()=>{
+        prompt('Мәтінді қолмен көшіріңіз:', text);
+      });
+    });
+  </script>
+</body>
+</html>
